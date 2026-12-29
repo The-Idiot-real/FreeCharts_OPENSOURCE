@@ -1,0 +1,4 @@
+﻿  FreeCharts_v1.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h(130,1): warning C4005: 'APIENTRY': macro redefinition
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\external\glfw\include\GLFW\glfw3.h(123,1): message : see previous definition of 'APIENTRY'
+  FreeCharts_v1.vcxproj -> J:\FreeCharts\FreeCharts_v1\x64\Debug\FreeCharts_v1.exe

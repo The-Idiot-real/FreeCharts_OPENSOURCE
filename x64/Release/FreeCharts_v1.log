@@ -1,0 +1,53 @@
+﻿  FreeCharts_v1.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\minwindef.h(130,1): warning C4005: 'APIENTRY': macro redefinition
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\external\glfw\include\GLFW\glfw3.h(123,1): message : see previous definition of 'APIENTRY'
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\pine\ScriptIndicator.h(14,29): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): error C2259: 'EMAIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\EMA.h(24,7): message : see declaration of 'EMAIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\FreeCharts_v1.cpp(355,37): message : see reference to function template instantiation 'std::unique_ptr<EMAIndicator,std::default_delete<EMAIndicator>> std::make_unique<EMAIndicator,,0>(void)' being compiled
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): error C2259: 'EMAIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\EMA.h(24,7): message : see declaration of 'EMAIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): error C2259: 'VIDYAIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\VIDYA.h(12,7): message : see declaration of 'VIDYAIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\FreeCharts_v1.cpp(367,39): message : see reference to function template instantiation 'std::unique_ptr<VIDYAIndicator,std::default_delete<VIDYAIndicator>> std::make_unique<VIDYAIndicator,,0>(void)' being compiled
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): error C2259: 'VIDYAIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\VIDYA.h(12,7): message : see declaration of 'VIDYAIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): error C2259: 'RSIIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\RSI.h(4,7): message : see declaration of 'RSIIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\FreeCharts_v1.cpp(379,47): message : see reference to function template instantiation 'std::unique_ptr<RSIIndicator,std::default_delete<RSIIndicator>> std::make_unique<RSIIndicator,,0>(void)' being compiled
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): error C2259: 'RSIIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\RSI.h(4,7): message : see declaration of 'RSIIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): error C2259: 'MACDIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\MACD.h(4,7): message : see declaration of 'MACDIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,32): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\FreeCharts_v1.cpp(386,47): message : see reference to function template instantiation 'std::unique_ptr<MACDIndicator,std::default_delete<MACDIndicator>> std::make_unique<MACDIndicator,,0>(void)' being compiled
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): error C2259: 'MACDIndicator': cannot instantiate abstract class
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\MACD.h(4,7): message : see declaration of 'MACDIndicator'
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : due to following members:
+D:\Visual Studio\VS IDE\VC\Tools\MSVC\14.37.32822\include\memory(3477,35): message : 'void Indicator::OnBar(const Candle &,int)': is abstract
+J:\FreeCharts\FreeCharts_v1\FreeCharts_v1\indicators\Indicator.h(29,18): message : see declaration of 'Indicator::OnBar'
+  BB.cpp
+  EMA.cpp
+  MACD.cpp
+  RSI.cpp
+  VIDYA.cpp
